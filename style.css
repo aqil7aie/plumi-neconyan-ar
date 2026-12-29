@@ -132,3 +132,21 @@
     #plumi-sheet { transition: none; }
 }
 body.reduced-motion #plumi-sheet { transition: none; }
+#plumi-pages {
+    display: flex; gap: 6px; padding: 4px 10px;
+    overflow-x: auto; border-bottom: 1px solid #2c2c2c;
+}
+.plumi-page {
+    flex: 1 0 auto; min-height: 40px; padding: 0 14px;
+    border-radius: 999px; border: 1px solid #3a3a3a;
+    background: #1d1d1d; color: #ddd; font-size: 15px;
+}
+.plumi-page-on { background: #f2f2f2; color: #111; border-color: #f2f2f2; font-weight: 700; }
+#plumi-tabs { border-top: 1px solid #2c2c2c; border-bottom: none; padding-bottom: max(6px, env(safe-area-inset-bottom)); }
+.plumi-group { margin: 6px 0 0; font-size: 16px; color: #fff; }
+.plumi-grow { flex: 1; min-width: 0; }
+#plumi-body input[type="search"] {
+    width: 100%; box-sizing: border-box; background: #101010; color: #f2f2f2;
+    border: 1px solid #3a3a3a; border-radius: 12px; padding: 10px; font-size: 16px;
+}
+#plumi-body a { color: #fff; text-decoration: underline; }

@@ -1,21 +1,20 @@
-MIT License
+بلومي — حارسة العالم، النسخة العربية لنيكونيان
+Plumi · Keeper of the World — Arabic version for Neconyan
 
-Copyright (c) 2026 Amani for Aqeel
+التأليف الأصلي: Pluniala
+قناتها: https://t.me/pluni_tavo
+النسخة العربية تُرجمت وبُنيت من النسخة المصدر 0.13.7.
+إن وُجدت نسخة أحدث عند صانعتها فهذه ليست الأخيرة بعد.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+أُنتجت هذه النسخة العربية بإذن كتابي من Pluniala بتاريخ 2026-12-29،
+وبشروطها الملزمة:
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. مجانية فقط: بلا بيع، ولا وصول مدفوع، ولا تبرع مقابل النسخة نفسها.
+2. يُذكر تأليفها (Pluniala) ورابط قناتها https://t.me/pluni_tavo
+   ويُذكر رقم النسخة المصدر التي تُرجمت منها (0.13.7).
+3. السلوك والواجهة يبقيان كما في الأصل؛ اسم بلومي وصورتها
+   لا يُستعملان لمشاريع أخرى.
+4. دعم الترجمة على عقيل: أسئلة النسخة العربية تُوجَّه إليه لا إلى صانعتها.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+كل الحقوق محفوظة لصانعتها. لا يجوز بيع هذه النسخة أو أي نسخة مشتقة
+منها، ولا إتاحتها بوصول مدفوع، ولا طلب تبرع مقابلها.

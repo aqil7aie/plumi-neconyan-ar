@@ -1,0 +1,134 @@
+/* بلومي العربية — ثيم غامق قسري، شيت سفلي يتبع الإصبع، أيقونات أبيض وأسود */
+#plumi-fab {
+    position: fixed;
+    left: 12px;
+    bottom: 104px;
+    z-index: 3500;
+    min-height: 44px;
+    padding: 0 16px;
+    border-radius: 999px;
+    border: 1px solid #555;
+    background: #111;
+    color: #fff;
+    font-size: 15px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, .55);
+}
+#plumi-wrap { display: none; }
+#plumi-wrap.plumi-open { display: block; }
+#plumi-backdrop {
+    position: fixed; inset: 0; z-index: 3600;
+    background: rgba(0, 0, 0, .55);
+}
+#plumi-sheet {
+    position: fixed;
+    left: 0; right: 0; bottom: 0;
+    z-index: 3601;
+    height: 92dvh;
+    display: flex;
+    flex-direction: column;
+    background: #141414;
+    color: #f2f2f2;
+    border-top: 1px solid #3a3a3a;
+    border-radius: 18px 18px 0 0;
+    box-shadow: 0 -8px 32px rgba(0, 0, 0, .6);
+    transition: transform .28s ease;
+    font-size: 16px;
+}
+#plumi-drag {
+    padding: 10px 0 4px;
+    display: flex; justify-content: center;
+    touch-action: none;
+    cursor: grab;
+}
+#plumi-handle {
+    width: 52px; height: 5px; border-radius: 999px; background: #666;
+}
+#plumi-tabs {
+    display: flex; gap: 6px;
+    padding: 6px 10px;
+    overflow-x: auto;
+    border-bottom: 1px solid #2c2c2c;
+}
+.plumi-tab {
+    flex: 1 0 auto;
+    min-height: 48px;
+    padding: 4px 12px;
+    border-radius: 12px;
+    border: 1px solid #3a3a3a;
+    background: #1d1d1d;
+    color: #ddd;
+    font-size: 16px;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+}
+.plumi-tab small { font-size: 11px; color: #999; letter-spacing: .04em; }
+.plumi-tab-on { background: #f2f2f2; color: #111; border-color: #f2f2f2; }
+.plumi-tab-on small { color: #444; }
+#plumi-statusbar {
+    display: flex; align-items: center; gap: 8px;
+    padding: 6px 12px;
+    min-height: 34px;
+    border-bottom: 1px solid #262626;
+}
+#plumi-status { flex: 1; font-size: 14px; color: #c9c9c9; }
+#plumi-body {
+    flex: 1;
+    overflow-y: auto;
+    padding: 12px;
+    display: flex; flex-direction: column; gap: 12px;
+    -webkit-overflow-scrolling: touch;
+}
+.plumi-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.plumi-btn {
+    min-height: 44px;
+    padding: 0 16px;
+    border-radius: 12px;
+    border: 1px solid #4a4a4a;
+    background: #222;
+    color: #fff;
+    font-size: 15px;
+}
+.plumi-btn:disabled { opacity: .45; }
+.plumi-ai-btn { background: #f2f2f2; color: #111; border-color: #f2f2f2; font-weight: 700; }
+.plumi-small { min-height: 38px; padding: 0 12px; font-size: 14px; }
+.plumi-danger { border-color: #7a3a3a; color: #ffb3b3; }
+.plumi-card {
+    border: 1px solid #333;
+    border-radius: 14px;
+    background: #1a1a1a;
+    padding: 10px;
+    display: flex; flex-direction: column; gap: 8px;
+}
+.plumi-card-head { flex-wrap: nowrap; }
+.plumi-title {
+    flex: 1; min-width: 0;
+    background: #111; color: #fff;
+    border: 1px solid #3a3a3a; border-radius: 10px;
+    padding: 10px; font-size: 16px; font-weight: 700;
+}
+.plumi-field { display: flex; flex-direction: column; gap: 6px; }
+.plumi-field > span { font-size: 15px; color: #ddd; font-weight: 700; }
+#plumi-body textarea,
+#plumi-body input[type="number"],
+#plumi-body select {
+    width: 100%;
+    box-sizing: border-box;
+    background: #101010;
+    color: #f2f2f2;
+    border: 1px solid #3a3a3a;
+    border-radius: 12px;
+    padding: 10px;
+    font-size: 16px;
+    line-height: 1.7;
+}
+.plumi-check {
+    display: inline-flex; align-items: center; gap: 8px;
+    min-height: 44px; font-size: 15px; color: #eee;
+}
+.plumi-check input { width: 22px; height: 22px; }
+.plumi-note { color: #aaa; font-size: 14px; line-height: 1.8; margin: 0; }
+.plumi-q { margin: 0; font-weight: 700; color: #fff; line-height: 1.8; }
+.plumi-a { margin: 0; color: #e6e6e6; line-height: 1.9; white-space: pre-wrap; }
+@media (prefers-reduced-motion: reduce) {
+    #plumi-sheet { transition: none; }
+}
+body.reduced-motion #plumi-sheet { transition: none; }
